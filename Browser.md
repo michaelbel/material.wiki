@@ -13,3 +13,12 @@ Browser.openBrowserUrl(getActivity(), R.string.GithubURL);
 
 Browser.openBrowserUrl(MainActivity.this, "https://github.com/");
 ```
+
+Open app in GooglePlay
+```java
+Browser.openAppInGooglePlay(getActivity());
+
+Browser.openAppInGooglePlay(getActivity(), getPackageName());
+
+Browser.openAppInGooglePlay(getActivity(), "com.android.chrome");
+```
