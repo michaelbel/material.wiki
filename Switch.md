@@ -1,6 +1,6 @@
 ## Overview
 
-**XML attributes:**
+XML attributes:
 ```xml
 xmlns:switch="http://schemas.android.com/apk/res-auto"
 
@@ -12,7 +12,7 @@ xmlns:switch="http://schemas.android.com/apk/res-auto"
         switch:animDuration="220"/>
 ```
 
-**Java methods:**
+Java methods:
 ```java
 Switch mSwitch = new Switch(context);
 mSwitch.withRTL(true);
