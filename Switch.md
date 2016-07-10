@@ -1,5 +1,3 @@
-## Overview
-
 XML attributes:
 ```xml
 xmlns:switch="http://schemas.android.com/apk/res-auto"
