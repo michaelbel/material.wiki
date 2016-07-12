@@ -3,15 +3,15 @@ XML attributes:
 xmlns:switch="http://schemas.android.com/apk/res-auto"
 
 <org.app.material.widget.Switch
-        android:id="@+id/mSwitch"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        switch:supportRTL="false"
-        switch:animDuration="220"
-        switch:thumbColorNormal="#F1F1F1"
-        switch:trackColorNormal="#B0AFAF"
-        switch:thumbColorActivated="#009688"
-        switch:trackColorActivated="#77C2BB"/>
+    android:id="@+id/mSwitch"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    switch:supportRTL="false"
+    switch:animDuration="220"
+    switch:thumbColorNormal="#F1F1F1"
+    switch:trackColorNormal="#B0AFAF"
+    switch:thumbColorActivated="#009688"
+    switch:trackColorActivated="#77C2BB"/>
 ```
 
 Java methods:
