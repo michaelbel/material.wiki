@@ -1,4 +1,4 @@
-##### Public methods:
+#### Public methods:
 
 In-App Browser ([Screen](http://vk.cc/5mZyqv))
 ```java
