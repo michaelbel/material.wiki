@@ -1,4 +1,4 @@
-###Public methods
+#### Public methods:
 
 ```java
 BottomPickerLayout bottomPickerLayout = new BottomPickerLayout(context);
